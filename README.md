@@ -56,5 +56,5 @@
 ---
 
 <p align="center">
-  <i>Learning continuously. Building practically. Growing technically.</i>
+  <i>Learning . Building . Deploying.</i>
 </p>
